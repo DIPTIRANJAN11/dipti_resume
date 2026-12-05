@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dipti Ranjan Bhola — Portfolio & Resume</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Scrollbar & Print Styles */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.4);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.6);
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: white !important;
+        color: #0f172a !important;
+      }
+      .print-break-inside {
+        break-inside: avoid;
+      }
+      section {
+        padding-top: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+      }
+    }
+
+    .glass-nav {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .edit-ring {
+      transition: all 0.2s ease;
+    }
+    body.is-editing .editable-card:hover {
+      outline: 2px dashed #6366f1;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-brand-500 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- BAKED-IN RESUME DATA (Automatically updated when exporting for Vercel) -->
+  <!-- ===================================================================== -->
+  <script id="baked-resume-data" type="application/json">
+  {
+    "pin": "1234",
+    "profile": {
+      "name": "Dipti Ranjan Bhola",
+      "headline": "Full-Stack Web Developer & Software Engineer",
+      "location": "Bhubaneswar, Odisha, India",
+      "availability": "Open to Opportunities & Collaborations",
+      "summary": "Passionate and detail-oriented software developer focused on crafting clean, human-centric web applications and scalable digital experiences. Experienced in modern JavaScript frameworks, responsive UI engineering, and community leadership.",
+      "email": "diptiranjan.bhola@example.com",
+      "phone": "+91 98765 43210",
+      "linkedin": "https://linkedin.com/in/diptiranjanbhola",
+      "github": "https://github.com/diptiranjanbhola",
+      "website": "https://diptiranjanbhola.vercel.app",
+      "avatar": ""
+    },
+    "experience": [
+      {
+        "id": "exp-1",
+        "role": "Frontend & Web Developer",
+        "company": "TechNova Digital Solutions",
+        "location": "Bhubaneswar, Odisha",
+        "duration": "Jan 2025 – Present",
+        "description": "Engineered responsive web interfaces using React, Tailwind CSS, and modern JavaScript. Improved core web vitals and page load speeds by 38% across client portals while collaborating closely with UI/UX designers."
+      },
+      {
+        "id": "exp-2",
+        "role": "Web Development Intern",
+        "company": "Kalinga Cloud Systems",
+        "location": "Remote / Odisha",
+        "duration": "Jun 2024 – Dec 2024",
+        "description": "Developed reusable component libraries, integrated RESTful APIs, and participated in agile sprint reviews to deliver customer-facing dashboards ahead of schedule."
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "degree": "Bachelor of Technology (B.Tech) in Computer Science & Engineering",
+        "institution": "Biju Patnaik University of Technology (BPUT), Odisha",
+        "year": "2021 – 2025",
+        "score": "CGPA: 8.6 / 10"
+      },
+      {
+        "id": "edu-2",
+        "degree": "Higher Secondary Education (Class XII — Science)",
+        "institution": "Council of Higher Secondary Education (CHSE), Odisha",
+        "year": "2019 – 2021",
+        "score": "88.4%"
+      }
+    ],
+    "skills": [
+      { "id": "sk-1", "name": "HTML5 & Semantic Web", "category": "Frontend" },
+      { "id": "sk-2", "name": "CSS3 & Tailwind CSS", "category": "Frontend" },
+      { "id": "sk-3", "name": "JavaScript (ES6+)", "category": "Frontend" },
+      { "id": "sk-4", "name": "React.js", "category": "Frontend" },
+      { "id": "sk-5", "name": "Node.js & Express", "category": "Backend" },
+      { "id": "sk-6", "name": "MongoDB & SQL", "category": "Backend" },
+      { "id": "sk-7", "name": "Git & GitHub", "category": "Tools" },
+      { "id": "sk-8", "name": "Vercel & Cloud Deployment", "category": "Tools" },
+      { "id": "sk-9", "name": "UI/UX Prototyping", "category": "Design" }
+    ],
+    "projects": [
+      {
+        "id": "proj-1",
+        "title": "Odisha Heritage & Tourism Explorer",
+        "tech": "React, Tailwind CSS, Leaflet Maps",
+        "liveUrl": "https://example.com",
+        "repoUrl": "https://github.com",
+        "description": "An interactive cultural discovery web app showcasing architectural landmarks, coastal destinations, and local artisans across Odisha with offline-ready itinerary planning.",
+        "image": ""
+      },
+      {
+        "id": "proj-2",
+        "title": "DevTrack — Personal Sprint & Habit Manager",
+        "tech": "JavaScript, LocalStorage API, Chart.js",
+        "liveUrl": "https://example.com",
+        "repoUrl": "https://github.com",
+        "description": "Lightweight productivity workspace tailored for developers to organize daily coding sprints, track learning milestones, and export weekly progress reports.",
+        "image": ""
+      }
+    ],
+    "certificates": [
+      {
+        "id": "cert-1",
+        "title": "Full-Stack Web Development Specialization",
+        "issuer": "Coursera / Meta",
+        "date": "November 2024",
+        "credentialUrl": "https://coursera.org",
+        "image": ""
+      },
+      {
+        "id": "cert-2",
+        "title": "Responsive Web Design & JavaScript Algorithms",
+        "issuer": "freeCodeCamp",
+        "date": "August 2024",
+        "credentialUrl": "https://freecodecamp.org",
+        "image": ""
+      }
+    ],
+    "volunteering": [
+      {
+        "id": "vol-1",
+        "role": "Lead Student Volunteer & Tech Mentor",
+        "organization": "Odisha Open Source & Coding Community",
+        "duration": "2023 – Present",
+        "description": "Organized weekend web development bootcamps for 150+ undergraduate students, mentoring beginners on Git workflows, HTML/CSS fundamentals, and building their first personal websites."
+      },
+      {
+        "id": "vol-2",
+        "role": "NSS Technical Coordinator",
+        "organization": "National Service Scheme (NSS)",
+        "duration": "2022 – 2024",
+        "description": "Coordinated digital literacy drives in rural communities and managed event registration portals for annual blood donation and tree plantation campaigns."
+      }
+    ],
+    "organizations": [
+      {
+        "id": "org-1",
+        "name": "Google Developer Student Clubs (GDSC)",
+        "role": "Core Web Team Member",
+        "duration": "2023 – 2024",
+        "details": "Collaborated on campus hackathons, built event microsites, and hosted hands-on workshops on modern frontend architectures."
+      },
+      {
+        "id": "org-2",
+        "name": "IEEE Computer Society Student Branch",
+        "role": "Active Student Member",
+        "duration": "2022 – 2025",
+        "details": "Participated in technical paper presentations, coding competitions, and regional student congresses."
+      }
+    ]
+  }
+  </script>
+
+  <!-- ===================================================================== -->
+  <!-- OWNER EDIT MODE STICKY BANNER (Hidden for regular visitors)           -->
+  <!-- ===================================================================== -->
+  <div id="owner-toolbar" class="hidden no-print sticky top-0 z-50 bg-indigo-950 text-white border-b border-indigo-700/60 shadow-xl">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="font-display font-semibold tracking-tight">Owner Edit Mode</span>
+        <span class="hidden md:inline text-indigo-300 text-xs">• Auto-saved locally in your browser</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button onclick="openSettingsModal()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-indigo-900 hover:bg-indigo-800 text-indigo-100 border border-indigo-700 transition cursor-pointer" title="Change Owner PIN or Reset">
+          <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">PIN / Backup</span>
+        </button>
+        <button onclick="openVercelHelpModal()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-indigo-900 hover:bg-indigo-800 text-indigo-100 border border-indigo-700 transition cursor-pointer">
+          <i data-lucide="help-circle" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Vercel Guide</span>
+        </button>
+        <button onclick="exportHtmlForVercel()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>Export HTML for Vercel</span>
+        </button>
+        <button onclick="exitEditMode()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-rose-600/90 hover:bg-rose-500 text-white font-medium transition cursor-pointer">
+          <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+          <span>Lock & Exit</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR                                                    -->
+  <!-- ===================================================================== -->
+  <header class="no-print sticky top-0 z-40 glass-nav bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand / Initials -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-brand-600 text-white font-display font-bold flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform" id="nav-initials">
+          DR
+        </div>
+        <span class="font-display font-bold text-slate-900 dark:text-white tracking-tight text-base sm:text-lg truncate max-w-[180px] sm:max-w-none" id="nav-name">
+          Dipti Ranjan Bhola
+        </span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#experience" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Experience</a>
+        <a href="#education" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Education</a>
+        <a href="#skills" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Skills</a>
+        <a href="#projects" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Projects</a>
+        <a href="#certificates" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Certificates</a>
+        <a href="#volunteering" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Volunteering</a>
+        <a href="#organizations" class="px-3 py-2 rounded-lg hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition">Organizations</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2">
+        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 transition cursor-pointer" title="Print or Save as PDF">
+          <i data-lucide="printer" class="w-4 h-4"></i>
+          <span>Save PDF</span>
+        </button>
+
+        <button onclick="toggleTheme()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 transition cursor-pointer" aria-label="Toggle Dark Mode">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-800 transition cursor-pointer" aria-label="Open Navigation Menu">
+          <i data-lucide="menu" class="w-5 h-5" id="mobile-menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 pt-2 pb-4 space-y-1">
+      <a href="#experience" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Experience</a>
+      <a href="#education" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Education</a>
+      <a href="#skills" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Skills</a>
+      <a href="#projects" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Projects</a>
+      <a href="#certificates" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Certificates</a>
+      <a href="#volunteering" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Volunteering</a>
+      <a href="#organizations" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900">Organizations</a>
+      <div class="pt-2 border-t border-slate-200 dark:border-slate-800">
+        <button onclick="window.print(); closeMobileMenu();" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-brand-600 text-white">
+          <i data-lucide="printer" class="w-4 h-4"></i>
+          <span>Print / Save Resume PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT CONTAINER                                                -->
+  <!-- ===================================================================== -->
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-14 space-y-16 sm:space-y-20">
+
+    <!-- 1. HERO / PROFILE SECTION -->
+    <section id="profile-section" class="relative bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+      <!-- Edit Profile Button (Visible only in Owner Edit Mode) -->
+      <div class="edit-only hidden no-print flex justify-end mb-4">
+        <button onclick="openProfileModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="edit-3" class="w-4 h-4"></i>
+          <span>Edit Profile & Photo</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-start md:items-center gap-6 sm:gap-8">
+        <!-- Avatar / Monogram -->
+        <div class="relative shrink-0">
+          <div id="hero-avatar-container" class="w-24 h-24 sm:w-32 sm:h-32 rounded-3xl bg-gradient-to-br from-brand-600 to-indigo-800 text-white flex items-center justify-center font-display font-extrabold text-3xl sm:text-4xl shadow-lg overflow-hidden border-4 border-white dark:border-slate-800">
+            <span id="hero-initials">DR</span>
+            <img id="hero-avatar-img" src="" alt="Dipti Ranjan Bhola" class="hidden w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Profile Text & Details -->
+        <div class="flex-1 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span id="hero-availability">Open to Opportunities & Collaborations</span>
+          </div>
+
+          <div>
+            <h1 id="hero-name" class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+              Dipti Ranjan Bhola
+            </h1>
+            <p id="hero-headline" class="mt-1.5 text-lg sm:text-xl font-medium text-brand-600 dark:text-brand-400">
+              Full-Stack Web Developer & Software Engineer
+            </p>
+          </div>
+
+          <p id="hero-summary" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+            Passionate and detail-oriented software developer focused on crafting clean, human-centric web applications and scalable digital experiences.
+          </p>
+
+          <!-- Contact Pills -->
+          <div id="hero-contacts" class="pt-2 flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EXPERIENCE SECTION -->
+    <section id="experience" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="briefcase" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Experience</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Professional journey & roles</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('experience')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Experience</span>
+        </button>
+      </div>
+
+      <div id="experience-list" class="space-y-4">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Education</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Academic background & qualifications</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('education')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Education</span>
+        </button>
+      </div>
+
+      <div id="education-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION -->
+    <section id="skills" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Skills & Technologies</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Core technical stack & tools</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Category Filter Pills -->
+          <div id="skill-filters" class="no-print flex flex-wrap gap-1.5">
+            <!-- Rendered dynamically -->
+          </div>
+          <button onclick="openItemModal('skills')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+            <span>Add Skill</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="skills-list" class="flex flex-wrap gap-2.5">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION (With Optional Image Upload) -->
+    <section id="projects" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="folder-git-2" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Featured Projects</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Selected builds, apps & open-source work</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('projects')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Project</span>
+        </button>
+      </div>
+
+      <div id="projects-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS SECTION (With Optional Certificate Image Upload) -->
+    <section id="certificates" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="award" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Licenses & Certifications</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Verified credentials & completed courses</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('certificates')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Certificate</span>
+        </button>
+      </div>
+
+      <div id="certificates-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 7. VOLUNTEERING SECTION -->
+    <section id="volunteering" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Volunteering & Community</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Social impact, mentoring & community service</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('volunteering')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Volunteering</span>
+        </button>
+      </div>
+
+      <div id="volunteering-list" class="space-y-4">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 8. ORGANIZATIONS & MEMBERSHIPS SECTION -->
+    <section id="organizations" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="users" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Organizations & Clubs</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Professional associations & campus leadership</p>
+          </div>
+        </div>
+        <button onclick="openItemModal('organizations')" class="edit-only hidden no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Organization</span>
+        </button>
+      </div>
+
+      <div id="organizations-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER WITH DISCREET OWNER ACCESS TRIGGER                             -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 mt-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+      <p>© <span id="footer-year">2026</span> <span id="footer-name" class="font-semibold text-slate-700 dark:text-slate-200">Dipti Ranjan Bhola</span>. All rights reserved.</p>
+      
+      <div class="no-print flex items-center gap-4">
+        <a href="#top" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Back to top ↑</a>
+        <!-- Discreet Owner Lock Button -->
+        <button onclick="triggerOwnerAuth()" id="owner-lock-btn" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer" title="Owner Access (Local Edit Mode)">
+          <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+          <span>Owner</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODALS (PIN Auth, Profile Editor, Dynamic Item Editor, Image Viewer)  -->
+  <!-- ===================================================================== -->
+
+  <!-- 1. OWNER PIN AUTH MODAL -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-2xl bg-brand-50 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-slate-900 dark:text-white">Owner Verification</h3>
+            <p class="text-xs text-slate-500">Unlock local editing mode</p>
+          </div>
+        </div>
+        <button onclick="closeModal('auth-modal')" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="verifyPin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Enter Owner PIN</label>
+          <input type="password" id="pin-input" inputmode="numeric" placeholder="Default PIN: 1234" required
+            class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-center text-lg tracking-widest font-mono" />
+          <p id="pin-error" class="hidden mt-1.5 text-xs text-rose-500 font-medium">Incorrect PIN. Try again (default is 1234).</p>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+          Unlock Editor
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. PROFILE EDITOR MODAL -->
+  <div id="profile-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl my-8 space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
+        <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Edit Profile Details</h3>
+        <button onclick="closeModal('profile-modal')" class="p-2 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="saveProfile(event)" class="space-y-4">
+        <!-- Optional Profile Picture Upload -->
+        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+          <div class="w-16 h-16 rounded-2xl bg-brand-600 text-white flex items-center justify-center font-bold text-xl overflow-hidden shrink-0" id="edit-avatar-preview">
+            DR
+          </div>
+          <div class="flex-1 text-center sm:text-left">
+            <label class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Profile Photo (Optional)</label>
+            <p class="text-xs text-slate-500 mb-2">Upload a square headshot or leave blank to display your initials monogram.</p>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+              <label class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                <span>Choose Image</span>
+                <input type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'profile-avatar')" />
+              </label>
+              <button type="button" onclick="clearProfileAvatar()" class="px-3 py-1.5 rounded-xl text-xs font-medium text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition cursor-pointer">
+                Remove Photo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Full Name *</label>
+            <input type="text" id="prof-name" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Professional Headline *</label>
+            <input type="text" id="prof-headline" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Location</label>
+            <input type="text" id="prof-location" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Status Badge</label>
+            <input type="text" id="prof-availability" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Email Address</label>
+            <input type="email" id="prof-email" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Phone Number</label>
+            <input type="text" id="prof-phone" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">LinkedIn URL</label>
+            <input type="url" id="prof-linkedin" placeholder="https://linkedin.com/in/..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">GitHub URL</label>
+            <input type="url" id="prof-github" placeholder="https://github.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Portfolio / Website URL</label>
+            <input type="url" id="prof-website" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">Professional Summary / Bio</label>
+            <textarea id="prof-summary" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm"></textarea>
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-2.5 pt-2">
+          <button type="button" onclick="closeModal('profile-modal')" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm cursor-pointer">Save Profile</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. DYNAMIC SECTION ITEM MODAL (Add / Edit Experience, Edu, Skill, Project, Cert, Vol, Org) -->
+  <div id="item-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl my-8 space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3.5">
+        <h3 id="item-modal-title" class="font-display text-lg font-bold text-slate-900 dark:text-white">Add Item</h3>
+        <button onclick="closeModal('item-modal')" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="item-form" onsubmit="saveSectionItem(event)" class="space-y-4">
+        <div id="item-form-fields" class="space-y-3.5">
+          <!-- Dynamically injected inputs -->
+        </div>
+
+        <div class="flex justify-end gap-2.5 pt-3 border-t border-slate-200 dark:border-slate-800">
+          <button type="button" onclick="closeModal('item-modal')" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm cursor-pointer">Save Entry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. IMAGE LIGHTBOX VIEWER (For Certificates & Project Screenshots) -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4" onclick="closeModal('lightbox-modal')">
+    <div class="relative max-w-4xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+      <button onclick="closeModal('lightbox-modal')" class="self-end mb-3 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition cursor-pointer">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Preview" class="max-h-[80vh] w-auto rounded-2xl shadow-2xl border border-white/10 object-contain bg-slate-900" />
+      <p id="lightbox-caption" class="mt-3 text-sm font-medium text-slate-200 text-center"></p>
+    </div>
+  </div>
+
+  <!-- 5. SETTINGS & JSON BACKUP MODAL -->
+  <div id="settings-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+        <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Owner Security & Backup</h3>
+        <button onclick="closeModal('settings-modal')" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Change PIN -->
+      <form onsubmit="updateOwnerPin(event)" class="space-y-2.5">
+        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Update Local Owner PIN</label>
+        <div class="flex gap-2">
+          <input type="text" id="new-pin-input" placeholder="New PIN (min 4 digits)" minlength="4" required
+            class="flex-1 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm font-mono" />
+          <button type="submit" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold cursor-pointer">Update</button>
+        </div>
+      </form>
+
+      <!-- JSON Backup / Restore -->
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
+        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500">JSON Data Backup</label>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="exportJsonBackup()" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold cursor-pointer">
+            <i data-lucide="file-down" class="w-4 h-4"></i>
+            <span>Download JSON</span>
+          </button>
+          <label class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold cursor-pointer">
+            <i data-lucide="file-up" class="w-4 h-4"></i>
+            <span>Restore JSON</span>
+            <input type="file" accept=".json" class="hidden" onchange="importJsonBackup(event)" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Reset to Baked Data -->
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-800">
+        <button onclick="resetToDefaultData()" class="w-full py-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 hover:bg-rose-100 text-xs font-semibold transition cursor-pointer">
+          Discard Local Drafts & Revert to Published Version
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. VERCEL DEPLOYMENT WORKFLOW MODAL -->
+  <div id="vercel-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+            <i data-lucide="rocket" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">How Vercel Publishing Works</h3>
+        </div>
+        <button onclick="closeModal('vercel-modal')" class="p-1.5 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+        <p>Because your portfolio is hosted on <strong>Vercel</strong> as a fast static site, visitors cannot modify your live page. Only you can edit it locally:</p>
+        <ol class="list-decimal pl-5 space-y-2">
+          <li><strong>Edit Locally:</strong> Unlock Owner Mode and update your name, skills, experience, projects, certificates, and optional images. Everything auto-saves in your browser.</li>
+          <li><strong>Export Single File:</strong> Click the green <span class="px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 font-semibold text-xs">Export HTML for Vercel</span> button.</li>
+          <li><strong>Deploy to Vercel:</strong> Replace your old <code>index.html</code> with the newly downloaded <code>index.html</code> (via GitHub push or Vercel CLI / drag-and-drop). Your uploaded images and updates are baked straight inside!</li>
+        </ol>
+      </div>
+
+      <div class="flex justify-end pt-2">
+        <button onclick="closeModal('vercel-modal')" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold cursor-pointer">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 border border-slate-700 dark:border-slate-200">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0"></i>
+      <span id="toast-message">Saved locally</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION JAVASCRIPT LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    const STORAGE_KEY = 'dipti_portfolio_resume_v1';
+    let resumeData = null;
+    let isEditMode = false;
+    let activeSkillFilter = 'All';
+
+    // Temporary state for modal editing & image uploads
+    let currentEditingSection = null;
+    let currentEditingId = null;
+    let tempUploadedImage = '';
+
+    // Initialize Application
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      loadResumeData();
+      renderAll();
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+      lucide.createIcons();
+
+      // Keyboard shortcut: Ctrl+Shift+E or Cmd+Shift+E to open Owner Mode
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'e') {
+          e.preventDefault();
+          if (!isEditMode) triggerOwnerAuth();
+        }
+      });
+    });
+
+    // -----------------------------------------------------------------------
+    // THEME MANAGEMENT (Light / Dark Mode)
+    // -----------------------------------------------------------------------
+    function initTheme() {
+      const savedTheme = localStorage.getItem('dipti_theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('dipti_theme', isDark ? 'dark' : 'light');
+    }
+
+    // -----------------------------------------------------------------------
+    // DATA PERSISTENCE (Baked HTML JSON + LocalStorage Override)
+    // -----------------------------------------------------------------------
+    function loadResumeData() {
+      const bakedScript = document.getElementById('baked-resume-data');
+      let bakedData = JSON.parse(bakedScript.textContent);
+
+      try {
+        const localSaved = localStorage.getItem(STORAGE_KEY);
+        if (localSaved) {
+          resumeData = JSON.parse(localSaved);
+        } else {
+          resumeData = bakedData;
+        }
+      } catch (err) {
+        console.error('Error reading localStorage, falling back to baked data:', err);
+        resumeData = bakedData;
+      }
+    }
+
+    function persistLocally(msg = 'Changes saved locally') {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(resumeData));
+        showToast(msg);
+      } catch (e) {
+        showToast('Storage full! Try using smaller images.');
+      }
+      renderAll();
+    }
+
+    // -----------------------------------------------------------------------
+    // OWNER AUTHENTICATION & EDIT MODE TOGGLE
+    // -----------------------------------------------------------------------
+    function triggerOwnerAuth() {
+      if (isEditMode) return;
+      document.getElementById('pin-input').value = '';
+      document.getElementById('pin-error').classList.add('hidden');
+      openModal('auth-modal');
+      setTimeout(() => document.getElementById('pin-input').focus(), 100);
+    }
+
+    function verifyPin(e) {
+      e.preventDefault();
+      const entered = document.getElementById('pin-input').value.trim();
+      const validPin = resumeData.pin || '1234';
+      if (entered === validPin) {
+        closeModal('auth-modal');
+        enterEditMode();
+      } else {
+        document.getElementById('pin-error').classList.remove('hidden');
+      }
+    }
+
+    function enterEditMode() {
+      isEditMode = true;
+      document.body.classList.add('is-editing');
+      document.getElementById('owner-toolbar').classList.remove('hidden');
+      document.getElementById('owner-lock-btn').classList.add('hidden');
+      renderAll();
+      showToast('Owner Edit Mode Unlocked');
+    }
+
+    function exitEditMode() {
+      isEditMode = false;
+      document.body.classList.remove('is-editing');
+      document.getElementById('owner-toolbar').classList.add('hidden');
+      document.getElementById('owner-lock-btn').classList.remove('hidden');
+      renderAll();
+      showToast('Locked — Viewing as Visitor');
+    }
+
+    function updateOwnerPin(e) {
+      e.preventDefault();
+      const newPin = document.getElementById('new-pin-input').value.trim();
+      if (newPin.length >= 4) {
+        resumeData.pin = newPin;
+        persistLocally('Owner PIN updated!');
+        document.getElementById('new-pin-input').value = '';
+        closeModal('settings-modal');
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // RENDERING ALL SECTIONS
+    // -----------------------------------------------------------------------
+    function renderAll() {
+      renderProfile();
+      renderExperience();
+      renderEducation();
+      renderSkills();
+      renderProjects();
+      renderCertificates();
+      renderVolunteering();
+      renderOrganizations();
+      updateEditVisibility();
+      lucide.createIcons();
+    }
+
+    function updateEditVisibility() {
+      document.querySelectorAll('.edit-only').forEach(el => {
+        if (isEditMode) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    }
+
+    function getInitials(name) {
+      if (!name) return 'DR';
+      const parts = name.trim().split(/\s+/);
+      if (parts.length === 1) return parts[0].substring(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    // 1. Render Profile
+    function renderProfile() {
+      const p = resumeData.profile;
+      const initials = getInitials(p.name);
+
+      document.title = `${p.name} — Portfolio & Resume`;
+      document.getElementById('nav-name').textContent = p.name;
+      document.getElementById('nav-initials').textContent = initials;
+      document.getElementById('footer-name').textContent = p.name;
+
+      document.getElementById('hero-name').textContent = p.name;
+      document.getElementById('hero-headline').textContent = p.headline;
+      document.getElementById('hero-summary').textContent = p.summary;
+      document.getElementById('hero-availability').textContent = p.availability || 'Available';
+      document.getElementById('hero-initials').textContent = initials;
+
+      const avatarImg = document.getElementById('hero-avatar-img');
+      const heroInitials = document.getElementById('hero-initials');
+      if (p.avatar) {
+        avatarImg.src = p.avatar;
+        avatarImg.classList.remove('hidden');
+        heroInitials.classList.add('hidden');
+      } else {
+        avatarImg.classList.add('hidden');
+        heroInitials.classList.remove('hidden');
+      }
+
+      // Contact Badges
+      const contacts = [];
+      if (p.location) {
+        contacts.push(`<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>${escapeHtml(p.location)}</span>`);
+      }
+      if (p.email) {
+        contacts.push(`<a href="mailto:${escapeHtml(p.email)}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-brand-50 dark:bg-slate-800/80 dark:hover:bg-brand-950/60 text-slate-700 dark:text-slate-200 transition"><i data-lucide="mail" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>${escapeHtml(p.email)}</a>`);
+      }
+      if (p.phone) {
+        contacts.push(`<a href="tel:${escapeHtml(p.phone)}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-brand-50 dark:bg-slate-800/80 dark:hover:bg-brand-950/60 text-slate-700 dark:text-slate-200 transition"><i data-lucide="phone" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>${escapeHtml(p.phone)}</a>`);
+      }
+      if (p.linkedin) {
+        contacts.push(`<a href="${escapeHtml(p.linkedin)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-brand-50 dark:bg-slate-800/80 dark:hover:bg-brand-950/60 text-slate-700 dark:text-slate-200 transition"><i data-lucide="linkedin" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>LinkedIn</a>`);
+      }
+      if (p.github) {
+        contacts.push(`<a href="${escapeHtml(p.github)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-brand-50 dark:bg-slate-800/80 dark:hover:bg-brand-950/60 text-slate-700 dark:text-slate-200 transition"><i data-lucide="github" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>GitHub</a>`);
+      }
+      if (p.website) {
+        contacts.push(`<a href="${escapeHtml(p.website)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-brand-50 dark:bg-slate-800/80 dark:hover:bg-brand-950/60 text-slate-700 dark:text-slate-200 transition"><i data-lucide="globe" class="w-3.5 h-3.5 text-brand-600 dark:text-brand-400"></i>Website</a>`);
+      }
+      document.getElementById('hero-contacts').innerHTML = contacts.join('');
+    }
+
+    // Card Action Controls Helper (Edit / Delete buttons in Owner Mode)
+    function renderCardActions(section, id) {
+      return `
+        <div class="edit-only hidden no-print flex items-center gap-1.5 shrink-0">
+          <button onclick="openItemModal('${section}', '${id}')" class="p-1.5 rounded-lg bg-slate-100 hover:bg-brand-100 dark:bg-slate-800 dark:hover:bg-brand-900/50 text-slate-600 dark:text-slate-300 hover:text-brand-600 transition cursor-pointer" title="Edit">
+            <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+          </button>
+          <button onclick="deleteSectionItem('${section}', '${id}')" class="p-1.5 rounded-lg bg-slate-100 hover:bg-rose-100 dark:bg-slate-800 dark:hover:bg-rose-950/60 text-slate-600 dark:text-slate-300 hover:text-rose-600 transition cursor-pointer" title="Delete">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      `;
+    }
+
+    // 2. Render Experience
+    function renderExperience() {
+      const container = document.getElementById('experience-list');
+      if (!resumeData.experience.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No experience added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.experience.map(item => `
+        <div class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-brand-300 dark:hover:border-brand-800 transition">
+          <div class="flex items-start justify-between gap-4">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white">${escapeHtml(item.role)}</h3>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300">${escapeHtml(item.duration)}</span>
+              </div>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">
+                ${escapeHtml(item.company)} ${item.location ? `<span class="text-slate-400">• ${escapeHtml(item.location)}</span>` : ''}
+              </p>
+            </div>
+            ${renderCardActions('experience', item.id)}
+          </div>
+          ${item.description ? `<p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(item.description)}</p>` : ''}
+        </div>
+      `).join('');
+    }
+
+    // 3. Render Education
+    function renderEducation() {
+      const container = document.getElementById('education-list');
+      if (!resumeData.education.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No education records added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.education.map(item => `
+        <div class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-3">
+          <div class="flex items-start justify-between gap-3">
+            <div class="space-y-1">
+              <span class="inline-block text-xs font-semibold text-brand-600 dark:text-brand-400">${escapeHtml(item.year)}</span>
+              <h3 class="font-display font-bold text-base text-slate-900 dark:text-white leading-snug">${escapeHtml(item.degree)}</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300">${escapeHtml(item.institution)}</p>
+            </div>
+            ${renderCardActions('education', item.id)}
+          </div>
+          ${item.score ? `
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80">
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                <i data-lucide="award" class="w-3.5 h-3.5 text-brand-500"></i>
+                ${escapeHtml(item.score)}
+              </span>
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    // 4. Render Skills & Category Filters
+    function renderSkills() {
+      const categories = ['All', ...new Set(resumeData.skills.map(s => s.category).filter(Boolean))];
+      if (!categories.includes(activeSkillFilter)) activeSkillFilter = 'All';
+
+      const filterContainer = document.getElementById('skill-filters');
+      filterContainer.innerHTML = categories.map(cat => {
+        const active = cat === activeSkillFilter;
+        return `
+          <button onclick="setSkillFilter('${escapeHtml(cat)}')" class="px-3 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer ${
+            active
+              ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm'
+              : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300'
+          }">
+            ${escapeHtml(cat)}
+          </button>
+        `;
+      }).join('');
+
+      const filtered = activeSkillFilter === 'All'
+        ? resumeData.skills
+        : resumeData.skills.filter(s => s.category === activeSkillFilter);
+
+      const listContainer = document.getElementById('skills-list');
+      if (!filtered.length) {
+        listContainer.innerHTML = `<p class="text-sm text-slate-400 italic">No skills found in this category.</p>`;
+        return;
+      }
+
+      listContainer.innerHTML = filtered.map(skill => `
+        <div class="editable-card inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+          <span class="text-sm font-medium text-slate-800 dark:text-slate-100">${escapeHtml(skill.name)}</span>
+          ${skill.category ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">${escapeHtml(skill.category)}</span>` : ''}
+          <div class="edit-only hidden no-print flex items-center gap-1 ml-1 pl-1.5 border-l border-slate-200 dark:border-slate-700">
+            <button onclick="openItemModal('skills', '${skill.id}')" class="text-slate-400 hover:text-brand-600 cursor-pointer" title="Edit Skill">
+              <i data-lucide="pencil" class="w-3 h-3"></i>
+            </button>
+            <button onclick="deleteSectionItem('skills', '${skill.id}')" class="text-slate-400 hover:text-rose-600 cursor-pointer" title="Remove Skill">
+              <i data-lucide="x" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setSkillFilter(cat) {
+      activeSkillFilter = cat;
+      renderSkills();
+      updateEditVisibility();
+      lucide.createIcons();
+    }
+
+    // 5. Render Projects (With Optional Image Support)
+    function renderProjects() {
+      const container = document.getElementById('projects-list');
+      if (!resumeData.projects.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No projects added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.projects.map(proj => `
+        <article class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col justify-between group">
+          <div>
+            ${proj.image ? `
+              <div class="relative aspect-video bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/80 dark:border-slate-800 cursor-pointer" onclick="openLightbox('${proj.image}', '${escapeHtml(proj.title)}')">
+                <img src="${proj.image}" alt="${escapeHtml(proj.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="no-print absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-slate-950/70 text-white text-xs font-medium backdrop-blur-sm flex items-center gap-1">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                  <span>Preview</span>
+                </div>
+              </div>
+            ` : ''}
+
+            <div class="p-5 sm:p-6 space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">${escapeHtml(proj.title)}</h3>
+                ${renderCardActions('projects', proj.id)}
+              </div>
+
+              ${proj.tech ? `
+                <div class="flex flex-wrap gap-1.5">
+                  ${proj.tech.split(',').map(t => `<span class="text-xs font-medium px-2.5 py-0.5 rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300">${escapeHtml(t.trim())}</span>`).join('')}
+                </div>
+              ` : ''}
+
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(proj.description)}</p>
+            </div>
+          </div>
+
+          ${(proj.liveUrl || proj.repoUrl) ? `
+            <div class="px-5 sm:px-6 py-3.5 bg-slate-50/70 dark:bg-slate-950/40 border-t border-slate-100 dark:border-slate-800 flex items-center gap-4 text-xs font-semibold">
+              ${proj.liveUrl ? `<a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-brand-600 dark:text-brand-400 hover:underline"><i data-lucide="external-link" class="w-3.5 h-3.5"></i>Live Demo</a>` : ''}
+              ${proj.repoUrl ? `<a href="${escapeHtml(proj.repoUrl)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:underline"><i data-lucide="github" class="w-3.5 h-3.5"></i>Source Code</a>` : ''}
+            </div>
+          ` : ''}
+        </article>
+      `).join('');
+    }
+
+    // 6. Render Certificates (With Optional Image Preview)
+    function renderCertificates() {
+      const container = document.getElementById('certificates-list');
+      if (!resumeData.certificates.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No certificates added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.certificates.map(cert => `
+        <div class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden flex flex-col justify-between group">
+          <div>
+            ${cert.image ? `
+              <div class="relative aspect-[16/10] bg-slate-100 dark:bg-slate-950 overflow-hidden border-b border-slate-200/80 dark:border-slate-800 cursor-pointer" onclick="openLightbox('${cert.image}', '${escapeHtml(cert.title)} — ${escapeHtml(cert.issuer)}')">
+                <img src="${cert.image}" alt="${escapeHtml(cert.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="no-print absolute bottom-2 right-2 px-2 py-1 rounded-lg bg-slate-950/75 text-white text-[11px] font-medium backdrop-blur-sm flex items-center gap-1">
+                  <i data-lucide="zoom-in" class="w-3 h-3"></i>
+                  <span>View Certificate</span>
+                </div>
+              </div>
+            ` : ''}
+
+            <div class="p-5 space-y-2">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-display font-bold text-base text-slate-900 dark:text-white leading-snug">${escapeHtml(cert.title)}</h3>
+                ${renderCardActions('certificates', cert.id)}
+              </div>
+              <p class="text-xs font-semibold text-brand-600 dark:text-brand-400">${escapeHtml(cert.issuer)}</p>
+              ${cert.date ? `<p class="text-xs text-slate-500 dark:text-slate-400">Issued ${escapeHtml(cert.date)}</p>` : ''}
+            </div>
+          </div>
+
+          ${cert.credentialUrl ? `
+            <div class="px-5 py-3 border-t border-slate-100 dark:border-slate-800/80">
+              <a href="${escapeHtml(cert.credentialUrl)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-400 transition">
+                <i data-lucide="badge-check" class="w-3.5 h-3.5 text-emerald-500"></i>
+                <span>Verify Credential</span>
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </a>
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    // 7. Render Volunteering
+    function renderVolunteering() {
+      const container = document.getElementById('volunteering-list');
+      if (!resumeData.volunteering.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No volunteering entries added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.volunteering.map(vol => `
+        <div class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <div class="flex items-start justify-between gap-4">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white">${escapeHtml(vol.role)}</h3>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">${escapeHtml(vol.duration)}</span>
+              </div>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">${escapeHtml(vol.organization)}</p>
+            </div>
+            ${renderCardActions('volunteering', vol.id)}
+          </div>
+          ${vol.description ? `<p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(vol.description)}</p>` : ''}
+        </div>
+      `).join('');
+    }
+
+    // 8. Render Organizations
+    function renderOrganizations() {
+      const container = document.getElementById('organizations-list');
+      if (!resumeData.organizations.length) {
+        container.innerHTML = `<p class="text-sm text-slate-400 italic">No organizations added yet.</p>`;
+        return;
+      }
+      container.innerHTML = resumeData.organizations.map(org => `
+        <div class="editable-card print-break-inside bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <h3 class="font-display font-bold text-base text-slate-900 dark:text-white">${escapeHtml(org.name)}</h3>
+              <p class="text-xs font-semibold text-brand-600 dark:text-brand-400 mt-0.5">${escapeHtml(org.role)} ${org.duration ? `• ${escapeHtml(org.duration)}` : ''}</p>
+            </div>
+            ${renderCardActions('organizations', org.id)}
+          </div>
+          ${org.details ? `<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(org.details)}</p>` : ''}
+        </div>
+      `).join('');
+    }
+
+    // -----------------------------------------------------------------------
+    // PROFILE MODAL EDITING
+    // -----------------------------------------------------------------------
+    function openProfileModal() {
+      const p = resumeData.profile;
+      document.getElementById('prof-name').value = p.name || '';
+      document.getElementById('prof-headline').value = p.headline || '';
+      document.getElementById('prof-location').value = p.location || '';
+      document.getElementById('prof-availability').value = p.availability || '';
+      document.getElementById('prof-email').value = p.email || '';
+      document.getElementById('prof-phone').value = p.phone || '';
+      document.getElementById('prof-linkedin').value = p.linkedin || '';
+      document.getElementById('prof-github').value = p.github || '';
+      document.getElementById('prof-website').value = p.website || '';
+      document.getElementById('prof-summary').value = p.summary || '';
+
+      tempUploadedImage = p.avatar || '';
+      updateProfileAvatarPreview();
+      openModal('profile-modal');
+    }
+
+    function updateProfileAvatarPreview() {
+      const box = document.getElementById('edit-avatar-preview');
+      if (tempUploadedImage) {
+        box.innerHTML = `<img src="${tempUploadedImage}" class="w-full h-full object-cover" />`;
+      } else {
+        box.textContent = getInitials(document.getElementById('prof-name').value || resumeData.profile.name);
+      }
+    }
+
+    function clearProfileAvatar() {
+      tempUploadedImage = '';
+      updateProfileAvatarPreview();
+    }
+
+    function saveProfile(e) {
+      e.preventDefault();
+      resumeData.profile = {
+        name: document.getElementById('prof-name').value.trim(),
+        headline: document.getElementById('prof-headline').value.trim(),
+        location: document.getElementById('prof-location').value.trim(),
+        availability: document.getElementById('prof-availability').value.trim(),
+        email: document.getElementById('prof-email').value.trim(),
+        phone: document.getElementById('prof-phone').value.trim(),
+        linkedin: document.getElementById('prof-linkedin').value.trim(),
+        github: document.getElementById('prof-github').value.trim(),
+        website: document.getElementById('prof-website').value.trim(),
+        summary: document.getElementById('prof-summary').value.trim(),
+        avatar: tempUploadedImage
+      };
+      closeModal('profile-modal');
+      persistLocally('Profile updated locally!');
+    }
+
+    // -----------------------------------------------------------------------
+    // DYNAMIC CRUD MODAL FOR ALL SECTIONS (Experience, Skills, Certs, etc.)
+    // -----------------------------------------------------------------------
+    const SECTION_SCHEMAS = {
+      experience: {
+        label: 'Experience',
+        fields: [
+          { key: 'role', label: 'Role / Job Title *', type: 'text', required: true, placeholder: 'e.g. Frontend Developer' },
+          { key: 'company', label: 'Company / Organization *', type: 'text', required: true, placeholder: 'e.g. TechNova Solutions' },
+          { key: 'duration', label: 'Duration *', type: 'text', required: true, placeholder: 'e.g. Jan 2025 – Present' },
+          { key: 'location', label: 'Location', type: 'text', placeholder: 'e.g. Bhubaneswar, Odisha' },
+          { key: 'description', label: 'Description & Key Achievements', type: 'textarea', placeholder: 'Summarize your responsibilities and impact...' }
+        ]
+      },
+      education: {
+        label: 'Education',
+        fields: [
+          { key: 'degree', label: 'Degree / Qualification *', type: 'text', required: true, placeholder: 'e.g. B.Tech in Computer Science' },
+          { key: 'institution', label: 'University / School *', type: 'text', required: true, placeholder: 'e.g. BPUT, Odisha' },
+          { key: 'year', label: 'Years / Graduation *', type: 'text', required: true, placeholder: 'e.g. 2021 – 2025' },
+          { key: 'score', label: 'CGPA / Percentage', type: 'text', placeholder: 'e.g. CGPA: 8.6 / 10' }
+        ]
+      },
+      skills: {
+        label: 'Skill',
+        fields: [
+          { key: 'name', label: 'Skill Name *', type: 'text', required: true, placeholder: 'e.g. React.js, Python, Figma' },
+          { key: 'category', label: 'Category', type: 'text', placeholder: 'e.g. Frontend, Backend, Tools, Soft Skills' }
+        ]
+      },
+      projects: {
+        label: 'Project',
+        hasImage: true,
+        imageLabel: 'Project Screenshot / Preview (Optional)',
+        fields: [
+          { key: 'title', label: 'Project Title *', type: 'text', required: true, placeholder: 'e.g. Odisha Heritage Explorer' },
+          { key: 'tech', label: 'Technologies Used (comma-separated)', type: 'text', placeholder: 'e.g. React, Tailwind CSS, Node.js' },
+          { key: 'liveUrl', label: 'Live Demo URL (Optional)', type: 'url', placeholder: 'https://...' },
+          { key: 'repoUrl', label: 'GitHub Repository URL (Optional)', type: 'url', placeholder: 'https://github.com/...' },
+          { key: 'description', label: 'Project Description *', type: 'textarea', required: true, placeholder: 'What does this project solve and how did you build it?' }
+        ]
+      },
+      certificates: {
+        label: 'Certificate',
+        hasImage: true,
+        imageLabel: 'Certificate Image / Scan (Optional)',
+        fields: [
+          { key: 'title', label: 'Certificate Name *', type: 'text', required: true, placeholder: 'e.g. Full-Stack Web Development' },
+          { key: 'issuer', label: 'Issuing Organization *', type: 'text', required: true, placeholder: 'e.g. Coursera, AWS, Google' },
+          { key: 'date', label: 'Issue Date', type: 'text', placeholder: 'e.g. November 2024' },
+          { key: 'credentialUrl', label: 'Credential Verification URL (Optional)', type: 'url', placeholder: 'https://...' }
+        ]
+      },
+      volunteering: {
+        label: 'Volunteering Experience',
+        fields: [
+          { key: 'role', label: 'Volunteer Role *', type: 'text', required: true, placeholder: 'e.g. Technical Mentor' },
+          { key: 'organization', label: 'Organization / Cause *', type: 'text', required: true, placeholder: 'e.g. Odisha Open Source Community' },
+          { key: 'duration', label: 'Duration *', type: 'text', required: true, placeholder: 'e.g. 2023 – Present' },
+          { key: 'description', label: 'Impact & Activities', type: 'textarea', placeholder: 'Describe your contributions...' }
+        ]
+      },
+      organizations: {
+        label: 'Organization / Membership',
+        fields: [
+          { key: 'name', label: 'Organization / Club Name *', type: 'text', required: true, placeholder: 'e.g. Google Developer Student Clubs' },
+          { key: 'role', label: 'Position / Membership Role *', type: 'text', required: true, placeholder: 'e.g. Core Web Lead' },
+          { key: 'duration', label: 'Duration', type: 'text', placeholder: 'e.g. 2023 – 2024' },
+          { key: 'details', label: 'Details', type: 'textarea', placeholder: 'Activities, leadership, or responsibilities...' }
+        ]
+      }
+    };
+
+    function openItemModal(section, id = null) {
+      currentEditingSection = section;
+      currentEditingId = id;
+      const schema = SECTION_SCHEMAS[section];
+      const existingItem = id ? resumeData[section].find(x => x.id === id) : null;
+
+      document.getElementById('item-modal-title').textContent = existingItem
+        ? `Edit ${schema.label}`
+        : `Add ${schema.label}`;
+
+      tempUploadedImage = (existingItem && existingItem.image) ? existingItem.image : '';
+
+      let html = schema.fields.map(f => {
+        const val = existingItem ? (existingItem[f.key] || '') : '';
+        if (f.type === 'textarea') {
+          return `
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">${f.label}</label>
+              <textarea id="field-${f.key}" rows="3" ${f.required ? 'required' : ''} placeholder="${f.placeholder || ''}"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm">${escapeHtml(val)}</textarea>
+            </div>
+          `;
+        }
+        return `
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-400 mb-1">${f.label}</label>
+            <input type="${f.type}" id="field-${f.key}" value="${escapeHtml(val)}" ${f.required ? 'required' : ''} placeholder="${f.placeholder || ''}"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 text-sm" />
+          </div>
+        `;
+      }).join('');
+
+      // Optional Image Upload Block for Projects & Certificates
+      if (schema.hasImage) {
+        html += `
+          <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-semibold text-slate-700 dark:text-slate-300">${schema.imageLabel}</label>
+              ${tempUploadedImage ? `<button type="button" onclick="removeItemImage()" class="text-xs text-rose-600 font-medium hover:underline cursor-pointer">Remove Image</button>` : ''}
+            </div>
+            <div id="item-image-preview-box" class="${tempUploadedImage ? '' : 'hidden'} rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 max-h-40 bg-slate-900 flex items-center justify-center">
+              <img id="item-image-preview" src="${tempUploadedImage}" class="max-h-40 w-auto object-contain" />
+            </div>
+            <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+              <i data-lucide="image-plus" class="w-4 h-4 text-brand-600"></i>
+              <span>${tempUploadedImage ? 'Replace Image' : 'Upload Image (Optional)'}</span>
+              <input type="file" accept="image/*" class="hidden" onchange="handleImageUpload(event, 'item-image')" />
+            </label>
+            <p class="text-[11px] text-slate-400">Images are automatically optimized and embedded into your portfolio file.</p>
+          </div>
+        `;
+      }
+
+      document.getElementById('item-form-fields').innerHTML = html;
+      openModal('item-modal');
+      lucide.createIcons();
+    }
+
+    function removeItemImage() {
+      tempUploadedImage = '';
+      const box = document.getElementById('item-image-preview-box');
+      if (box) box.classList.add('hidden');
+    }
+
+    function saveSectionItem(e) {
+      e.preventDefault();
+      const schema = SECTION_SCHEMAS[currentEditingSection];
+      const entry = {
+        id: currentEditingId || `${currentEditingSection}-${Date.now()}`
+      };
+
+      schema.fields.forEach(f => {
+        entry[f.key] = document.getElementById(`field-${f.key}`).value.trim();
+      });
+
+      if (schema.hasImage) {
+        entry.image = tempUploadedImage || '';
+      }
+
+      if (currentEditingId) {
+        const idx = resumeData[currentEditingSection].findIndex(x => x.id === currentEditingId);
+        if (idx !== -1) resumeData[currentEditingSection][idx] = entry;
+      } else {
+        resumeData[currentEditingSection].unshift(entry);
+      }
+
+      closeModal('item-modal');
+      persistLocally(`${schema.label} saved!`);
+    }
+
+    function deleteSectionItem(section, id) {
+      resumeData[section] = resumeData[section].filter(item => item.id !== id);
+      persistLocally('Item removed');
+    }
+
+    // -----------------------------------------------------------------------
+    // IMAGE COMPRESSION & BASE64 EMBEDDING (Keeps Vercel file lightweight)
+    // -----------------------------------------------------------------------
+    function handleImageUpload(event, targetType) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(readerEvent) {
+        const img = new Image();
+        img.onload = function() {
+          // Resize large images to max 1000px width/height for fast loading & compact storage
+          const maxDim = targetType === 'profile-avatar' ? 400 : 1000;
+          let width = img.width;
+          let height = img.height;
+
+          if (width > maxDim || height > maxDim) {
+            if (width > height) {
+              height = Math.round((height * maxDim) / width);
+              width = maxDim;
+            } else {
+              width = Math.round((width * maxDim) / height);
+              height = maxDim;
+            }
+          }
+
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+
+          // Compress as WebP or JPEG
+          tempUploadedImage = canvas.toDataURL('image/jpeg', 0.82);
+
+          if (targetType === 'profile-avatar') {
+            updateProfileAvatarPreview();
+          } else {
+            const box = document.getElementById('item-image-preview-box');
+            const preview = document.getElementById('item-image-preview');
+            if (box && preview) {
+              preview.src = tempUploadedImage;
+              box.classList.remove('hidden');
+            }
+          }
+          showToast('Image attached & optimized');
+        };
+        img.src = readerEvent.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // -----------------------------------------------------------------------
+    // EXPORT SINGLE-FILE HTML FOR VERCEL DEPLOYMENT
+    // -----------------------------------------------------------------------
+    function exportHtmlForVercel() {
+      // Clone current document to construct a clean, locked, visitor-ready HTML file
+      const docClone = document.documentElement.cloneNode(true);
+
+      // 1. Bake current resumeData JSON directly into #baked-resume-data
+      const bakedNode = docClone.querySelector('#baked-resume-data');
+      bakedNode.textContent = '\n  ' + JSON.stringify(resumeData, null, 2) + '\n  ';
+
+      // 2. Ensure Owner Edit Mode UI is hidden by default in the exported file
+      docClone.querySelector('body').classList.remove('is-editing');
+      const toolbar = docClone.querySelector('#owner-toolbar');
+      if (toolbar) toolbar.classList.add('hidden');
+      const lockBtn = docClone.querySelector('#owner-lock-btn');
+      if (lockBtn) lockBtn.classList.remove('hidden');
+
+      docClone.querySelectorAll('.edit-only').forEach(el => el.classList.add('hidden'));
+      ['auth-modal', 'profile-modal', 'item-modal', 'lightbox-modal', 'settings-modal', 'vercel-modal'].forEach(id => {
+        const m = docClone.querySelector('#' + id);
+        if (m) m.classList.add('hidden');
+      });
+
+      // 3. Remove Lucide's rendered inline SVG mutations inside icon placeholders so Lucide re-initializes cleanly on load
+      // (Lucide replaces <i data-lucide="..."> with <svg data-lucide="...">, which works fine on re-run, so keeping clean HTML is seamless)
+
+      const finalHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast('Downloaded index.html ready for Vercel!');
+    }
+
+    // JSON Backup & Reset Utilities
+    function exportJsonBackup() {
+      const blob = new Blob([JSON.stringify(resumeData, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'dipti-ranjan-bhola-resume-backup.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('JSON backup downloaded');
+    }
+
+    function importJsonBackup(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (parsed && parsed.profile) {
+            resumeData = parsed;
+            persistLocally('Backup restored successfully!');
+            closeModal('settings-modal');
+          } else {
+            showToast('Invalid resume backup file');
+          }
+        } catch (err) {
+          showToast('Error reading JSON file');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetToDefaultData() {
+      localStorage.removeItem(STORAGE_KEY);
+      loadResumeData();
+      renderAll();
+      closeModal('settings-modal');
+      showToast('Reverted to published version');
+    }
+
+    // -----------------------------------------------------------------------
+    // UI HELPERS (Modals, Lightbox, Mobile Menu, Toast, Escaping)
+    // -----------------------------------------------------------------------
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    function openSettingsModal() {
+      openModal('settings-modal');
+    }
+
+    function openVercelHelpModal() {
+      openModal('vercel-modal');
+    }
+
+    function openLightbox(src, caption = '') {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      openModal('lightbox-modal');
+      lucide.createIcons();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3000);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+  </script>
+</body>
+</html>
